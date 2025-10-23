@@ -1,0 +1,18 @@
+[
+  {
+    "text": "Buy Grocery before weekend",
+    "created": "2025-10-21T16:33:12.135389",
+    "deadline": null,
+    "rule_priority": "Low",
+    "ml_priority": null,
+    "done": false
+  },
+  {
+    "text": "\u201cFinish AI report by Friday (important)\u201d",
+    "created": "2025-10-21T16:32:39.672328",
+    "deadline": null,
+    "rule_priority": "Medium",
+    "ml_priority": null,
+    "done": false
+  }
+]
